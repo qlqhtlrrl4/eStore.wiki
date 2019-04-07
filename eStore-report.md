@@ -5,10 +5,12 @@ Products 페이지에서 각각의 Product 정보를 보기 위하여 아이콘�
 이 아이콘을 클릭하면 product 마다 가지고있는 id 값을 /productDetail/${product.id} 의 형태로 request가 발생함.
 
 1.2
+
 @RequestMapping("/viewProduct/{productId}") 
 public String viewProduct(@PathVariable int productId, Model model)  {       
 
-        return "viewProduct";     }   이 부분에 코드를 추가 작성
+        return "viewProduct";      이 부분에 코드를 추가 작성
+}   
 
 
 @RequestMapping("/productDetail/{productId}")
